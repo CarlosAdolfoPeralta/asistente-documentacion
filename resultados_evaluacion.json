@@ -1,0 +1,69 @@
+{
+    "resultados": [
+        {
+            "pregunta": "Que es el test de Mach 3?",
+            "respuesta_esperada": "El test de Mach 3 es una prueba numérica utilizada para validar códigos hidrodinámicos. Esta prueba consiste en simular el flujo de un gas con número de Mach igual a 3 en un túnnel de viento que presenta una discontinuidad geométrica, representada por un escalón que modifica abruptamente la sección del conducto. Este test es ampliamente utilizado para validar códigos hidrodinámicos, similar al test de túnel de viento Mach 3 presentado en el trabajo de Stone y M. L. Norman, 1992, utilizando el software ZEUS-2D.",
+            "respuesta_generada": "El test de Mach 3 es un tipo de simulación numérica que se utiliza para validar códigos hidrodinámicos. Este test consiste en simular el flujo de un gas supersónico con número de Mach igual a 3 en un túnel que presenta una discontinuidad geométrica, específicamente un escalón que modifica abruptamente la sección del conducto. Este tipo de prueba es una operación ampliamente utilizada para validar códigos hidrodinámicos y se presenta en el trabajo de Stone y M. L. Norman, 1992, con el uso del código ZEUS-2D.\n\nFuentes:\n- Carlos Peralta Tesis Doctoral comprimida.pdf, página 110\n- Carlos Peralta Tesis Doctoral comprimida.pdf, página 42\n- Carlos Peralta Tesis Doctoral comprimida.pdf, página 95\n- Tesis Carlos Adolfo Peralta versión final.pdf, página 97\n- Tesis Carlos Adolfo Peralta versión final.pdf, página 42",
+            "metricas": {
+                "faithfulness": 2,
+                "relevancy": 3,
+                "justificacion": "La respuesta menciona correctamente que el test de Mach 3 es una simulación numérica utilizada para validar códigos hidrodinámicos. Sin embargo, no explica qué es el test de Mach 3 por sí solo, lo que resulta en una falta de claridad. En cuanto a la relevancia, el texto resume correctamente la información del contexto sin introducir información adicional que no sea relevante para la pregunta.",
+                "correctness": 4,
+                "justificacion_correctness": "La respuesta generada explica correctamente el concepto del test de Mach 3 y describe sus características principales. Sin embargo, hay una diferencia en el valor del número de Mach mencionado, que la respuesta generada lo define como 'supersónico' en lugar de 'más de 3', lo cual podría interpretarse como un fallo en la precisión del informe original. Sin embargo, la mayoría de la información proporcionada y su contexto general se mantienen sin alteraciones, lo cual la hace considerada como correcta en su mayoría."
+            }
+        },
+        {
+            "pregunta": "Las estrellas tienen campos magneticos?",
+            "respuesta_esperada": "Sí, las estrellas tienen campos magnéticos. En la tesis de Carlos Peralta Tesis Doctoral comprimida.pdf, página 74, se menciona que en la Fig. 6.20 se distinguen claramente las líneas de campo provenientes del disco de acrecimiento de aquellas asociadas al campo magnético de la estrella. Esto indica que las estrellas tienen campos magnéticos.",
+            "respuesta_generada": "Sí, las estrellas tienen campos magnéticos. Los documentos mencionan el uso de la ecuación de Grad-Shafranov para describir la magnetósfera de las estrellas, lo que implica que tienen campos magnéticos. Además, se menciona la presencia de líneas de campo asociadas al campo magnético de la estrella en la Figura 6.20, lo que confirma que las estrellas poseen campos magnéticos.\n\nFuentes:\n- Tesis Carlos Adolfo Peralta versión final.pdf, página 67\n- Carlos Peralta Tesis Doctoral comprimida.pdf, página 74\n- Tesis Carlos Adolfo Peralta versión final.pdf, página 73\n- Tesis Carlos Adolfo Peralta versión final.pdf, página 11\n- Carlos Peralta Tesis Doctoral comprimida.pdf, página 107",
+            "metricas": {
+                "faithfulness": 3,
+                "relevancy": 4,
+                "justificacion": "La respuesta es fiel al contexto en que se menciona la existencia de campos magnéticos en las estrellas, pero no se enfoca directamente en la pregunta sobre si las estrellas tienen campos magnéticos. Además, la respuesta proporciona información adicional sobre la descripción de la magnetósfera de las estrellas, lo que a veces puede hacerla menos relevante para la pregunta específica.",
+                "correctness": 5,
+                "justificacion_correctness": "La respuesta generada correctamente expresa la información que las estrellas tienen campos magnéticos, utilizando referencias similares a la respuesta esperada. Menciona la ecuación de Grad-Shafranov y la Figura 6.20, igual que la respuesta esperada. Además, menciona páginas específicas de las tesis mencionadas, lo que proporciona más credibilidad a la afirmación."
+            }
+        },
+        {
+            "pregunta": "Que describe la ecuacion de Grad Shafranov?",
+            "respuesta_esperada": "La ecuación de Grad-Shafranov es un modelo simplificado en el que el plasma está en equilibrio libre de fuerzas. Es un modelo idealizado y no incorpora efectos como la inercia del plasma, la presión tórmica o los efectos gravitatorios. En este modelo, la evolución del plasma no se puede describir de manera directa y no se puede predecir la velocidad del jet. La principal limitación de este modelo es que es no lineal y bastante más compleja que la ecuación de Laplace. Además, requiere especificar una función Bφ(Ψ), que es la distribución de la componente toroidal del campo magnético en función de la función de flujo Ψ. Esto implica que se debe elegir la relación funcional entre estos parámetros, lo que puede introducir un cierto grado de arbitrariedad o dependencia de supuestos externos.",
+            "respuesta_generada": "La ecuación de Grad-Shafranov es una ecuación no lineal que se utiliza comúnmente en el estudio del equilibrio de campos magnéticos en plasma, especialmente en contextos relacionados con las estructuras magnéticas en discos de acrecimiento, como los discos de polvo y los campos magnéticos asociados a jets astrofísicos.\n\nEl modelo de Grad-Shafranov es importante porque describe la forma y la distribución de los campos magnéticos en estos discos, pero su principal limitación es que es no lineal y bastante compleja, lo que hace que su resolución numérica sea difícil. Además, implica la especificación de una función Bφ(Ψ), que es la distribución de la componente toroidal del campo magnético en función de la función de flujo Ψ. Esta relación funcional debe ser elegida basándose en consideraciones físicas o tomada de simulaciones más completas, lo que introduce un cierto grado de arbitrariedad o dependencia de supuestos externos. \n\nPor lo tanto, aunque es un modelo útil para entender las estructuras magnéticas en estos contextos, no permite una descripción completa y directa de la dinámica del plasma.\n\nFuentes:\n- Tesis Carlos Adolfo Peralta versión final.pdf, página 90\n- Carlos Peralta Tesis Doctoral comprimida.pdf, página 26\n- Tesis Carlos Adolfo Peralta versión final.pdf, página 12\n- Carlos Peralta Tesis Doctoral comprimida.pdf, página 159\n- Carlos Peralta Tesis Doctoral comprimida.pdf, página 1",
+            "metricas": {
+                "faithfulness": 2,
+                "relevancy": 2,
+                "justificacion": "La respuesta aborda varios aspectos relacionados con la ecuación de Grad-Shafranov, pero no proporciona una descripción detallada de la ecuación misma. La respuesta se centra más en explicar los desafíos y limitaciones del modelo, lo que distorsiona la relevancia a la pregunta específica sobre la ecuación.",
+                "correctness": 4,
+                "justificacion_correctness": "La respuesta generada describe correctamente la ecuación de Grad-Shafranov y explica algunos de sus aspectos clave como su naturaleza no lineal, su relevancia en el estudio de campos magnéticos en plasma, y su principal limitación que implica la especificación de una función Bφ(Ψ). Sin embargo, la respuesta omitió detalles específicos como la idea de equilibrio libre de fuerzas, la presencia de la función de flujo Ψ, y mencionó una cantidad menor de fuentes en comparación con la respuesta esperada."
+            }
+        },
+        {
+            "pregunta": "Existen los campos magnéticos semilla?",
+            "respuesta_esperada": "Sí, existen campos magnéticos semilla. El documento menciona que la batería de Biermann puede ser el mecanismo conocido para generar estos campos magnéticos semilla. El mecanismo de Biermann indica que los campos magnéticos pueden desarrollarse espontáneamente en presencia de gradientes no paralelas de la presión electrónica pe y de la densidad electrónica ne.",
+            "respuesta_generada": "Basándome en los documentos proporcionados, no hay información específica sobre la existencia de campos magnéticos semillas. Los documentos hablan sobre el papel del campo magnético en la dinámica de los discos de aceleración y en la formación de jets astros, pero no mencionan nada sobre campos magnéticos semillas.\n\nFuentes:\n- Tesis Carlos Adolfo Peralta versión final.pdf, página 98\n- Carlos Peralta Tesis Doctoral comprimida.pdf, página 2\n- Tesis Carlos Adolfo Peralta versión final.pdf, página 46\n- Carlos Peralta Tesis Doctoral comprimida.pdf, página 44\n- Carlos Peralta Tesis Doctoral comprimida.pdf, página 85",
+            "metricas": {
+                "faithfulness": 3,
+                "relevancy": 4,
+                "justificacion": "La respuesta es generalmente fiel al contexto, pero no proporciona información específica sobre campos magnéticos semillas. La relevancia es alta porque el texto pregunta sobre la existencia de campos magnéticos semillas, y aunque no hay información específica sobre este tema en el contexto, se habla de campos magnéticos en general. La puntuación de fiabilidad es moderada porque no hay una afirmación directa sobre campos magnéticos semillas en el contexto, pero la respuesta explica claramente que no se encontraron referencias específicas en el texto proporcionado.",
+                "correctness": 2,
+                "justificacion_correctness": "La respuesta generada sugiere que no hay evidencia específica de campos magnéticos semillas en los documentos proporcionados. Menciona la falta de información sobre estos campos, lo que es correcto según los datos proporcionados. Sin embargo, la respuesta esperada enfatiza la posibilidad de que el mecanismo Biermann podría ser responsable de estos campos, lo que no se expresa explícitamente en la respuesta generada."
+            }
+        },
+        {
+            "pregunta": "Que es un jet?",
+            "respuesta_esperada": "Un jet, en el contexto de astrofísica, se refiere a una fuente de alta energía que fluye a través de un disco de accretion o disco de acréscimo, especialmente en los sistemas de estrellas recién formadas. Estos jets son extensiones que salen de las regiones de la estrella donde se forma el disco de acréscimo y se dirigen en una dirección perpendicular al disco. Algunos jets son relativamente lentos, mientras que otros pueden alcanzar velocidades muy elevadas. Los jets pueden ser una característica de sistemas de estrellas recién formadas y de estrellas jóvenes, contribuyendo a la evolución de estos sistemas astronómicos.",
+            "respuesta_generada": "Un jet es un tipo de flujos que se generan en sistemas estelares, especialmente en la parte del disco de accretion alrededor de estrellas jovenes o estrellas en proceso de formación. Estos flujos de materia se originan generalmente del interior del disco y se dirigen hacia fuera a lo largo de una aguja. Los jets pueden tener una velocidad muy alta, que a veces supera la velocidad del sonido, y son generados por un mecanismo de turbulencia magneto-hidrodinámica asociado a la presencia de campos magnéticos.\n\nEn el contexto de la tesis de Carlos Peralta, se habla sobre el estudio de estos flujos, en particular los jets que surgen de los discos de accretion, y cómo estos flujos pueden surgir de diferentes regiones del disco en diferentes velocidades. El trabajo de Peralta se centra en comprender mejor estos jets y cómo sus propiedades, como las velocidades y la presencia de campos magnéticos, se relacionan con la masa del objeto central y la estructura del disco de accretion.\n\nFuentes:\n- Carlos Peralta Tesis Doctoral comprimida.pdf, página 10\n- Carlos Peralta Tesis Doctoral comprimida.pdf, página 44\n- Carlos Peralta Tesis Doctoral comprimida.pdf, página 85\n- Carlos Peralta Tesis Doctoral comprimida.pdf, página 146\n- Carlos Peralta Tesis Doctoral comprimida.pdf, página 1",
+            "metricas": {
+                "faithfulness": 3,
+                "relevancy": 4,
+                "justificacion": "La respuesta proporciona información relevante sobre jets, pero no está completamente respaldada por el contexto dado. Además, aunque aborda la relevancia de la pregunta, la precisión de las respuestas puede mejorar con la información más específica del contexto.",
+                "correctness": 3,
+                "justificacion_correctness": "La respuesta generada explica correctamente qué es un jet y menciona aspectos relacionados como su origen en sistemas estelares y su asociación con discos de accretión. También menciona elementos derivados de la tesis de Carlos Peralta, lo cual es relevante. Sin embargo, no explica claramente el término 'jet' en el contexto de la astrofísica, como lo hace la respuesta esperada, y no aborda el tema del disco de accretión de manera directa en el contexto de los jets."
+            }
+        }
+    ],
+    "promedios": {
+        "faithfulness": 2.6,
+        "relevancy": 3.4,
+        "correctness": 3.6
+    }
+}
