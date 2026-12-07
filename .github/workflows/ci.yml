@@ -1,4 +1,3 @@
-
 name: CI
 
 on:
@@ -27,3 +26,8 @@ jobs:
 
       - name: Verificar sintaxis Python
         run: python -m compileall -q .
+
+      - name: Ejecutar tests
+        run: python -m pytest -v
+
+
